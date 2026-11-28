@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/1W5Du9CclU9myih1pu1eA5"><img src="assets/now-playing.svg" alt="last played: Art of War by Avenoir" width="420"></a>
+<a href="https://open.spotify.com/track/1TYqrI2JRi6QssuRMTh2iy"><img src="assets/now-playing.svg" alt="listening to: All I Need by Lloyd" width="420"></a>
 <!--now:end-->
 
 **right now:**
