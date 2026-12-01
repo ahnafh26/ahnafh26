@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/1f5cbQtDrykjarZVrShaDI"><img src="assets/now-playing.svg" alt="last played: Drowning (feat. Kodak Black) by A Boogie Wit da Hoodie, Kodak Black" width="420"></a>
+<a href="https://open.spotify.com/track/737qboVuEkiDl2DmoU89Qk"><img src="assets/now-playing.svg" alt="last played: Triflin Hoes by Lil Durk" width="420"></a>
 <!--now:end-->
 
 **right now:**
