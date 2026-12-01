@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/737qboVuEkiDl2DmoU89Qk"><img src="assets/now-playing.svg" alt="last played: Triflin Hoes by Lil Durk" width="420"></a>
+<a href="https://open.spotify.com/track/2J6OF7CkpdQGSfm1wdclqn"><img src="assets/now-playing.svg" alt="last played: Clouded by Brent Faiyaz" width="420"></a>
 <!--now:end-->
 
 **right now:**
