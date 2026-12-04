@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/2PWTZV5znjLtZC5T1EVJvL"><img src="assets/now-playing.svg" alt="last played: this is what falling in love feels like by JVKE" width="420"></a>
+<a href="https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36"><img src="assets/now-playing.svg" alt="last played: one of wun by Gunna" width="420"></a>
 <!--now:end-->
 
 **right now:**
