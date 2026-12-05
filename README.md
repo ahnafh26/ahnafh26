@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36"><img src="assets/now-playing.svg" alt="last played: one of wun by Gunna" width="420"></a>
+<a href="https://open.spotify.com/track/7Mff3LXnnfQT8ZNRiCjmE5"><img src="assets/now-playing.svg" alt="last played: SMALL TOWN FAME by Drake" width="420"></a>
 <!--now:end-->
 
 **right now:**
