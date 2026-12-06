@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/0IJA9KP6rT55jrP1YpTdhx"><img src="assets/now-playing.svg" alt="last played: Out Of Love (feat. Internet Money) by Lil Tecca, Internet Money" width="420"></a>
+<a href="https://open.spotify.com/track/3bWEONUAlVrGAB4NqQiT2R"><img src="assets/now-playing.svg" alt="last played: KEHLANI by Jordan Adetunji" width="420"></a>
 <!--now:end-->
 
 **right now:**
