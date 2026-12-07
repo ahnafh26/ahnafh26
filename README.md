@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/3bWEONUAlVrGAB4NqQiT2R"><img src="assets/now-playing.svg" alt="last played: KEHLANI by Jordan Adetunji" width="420"></a>
+<a href="https://open.spotify.com/track/156LzfvMNKuXuiot4uzhGD"><img src="assets/now-playing.svg" alt="last played: No Complaints (feat. Offset &amp; Drake) (Bonus) by Metro Boomin, Offset" width="420"></a>
 <!--now:end-->
 
 **right now:**
