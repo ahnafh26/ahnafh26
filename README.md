@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/54N8YQb53fKmVCNmbwoSVi"><img src="assets/now-playing.svg" alt="last played: F o r C e r t a i n by PARTYNEXTDOOR" width="420"></a>
+<a href="https://open.spotify.com/track/6dgZEk3lBngRHrUodnCY3y"><img src="assets/now-playing.svg" alt="last played: Snowy Serenity by Lavender Balm" width="420"></a>
 <!--now:end-->
 
 **right now:**
