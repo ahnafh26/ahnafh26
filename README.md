@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/40iJIUlhi6renaREYGeIDS"><img src="assets/now-playing.svg" alt="listening to: Fair Trade (with Travis Scott) by Drake, Travis Scott" width="420"></a>
+<a href="https://open.spotify.com/track/0XC2XLg6BxBM5DLLCIhP3C"><img src="assets/now-playing.svg" alt="last played: CRYING IN CHANEL by Drake" width="420"></a>
 <!--now:end-->
 
 **right now:**
