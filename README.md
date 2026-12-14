@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/2Hh3ETdQKrmSI3QS0hme7g"><img src="assets/now-playing.svg" alt="last played: Too Many Nights (feat. Don Toliver &amp; with Future) by Metro Boomin, Future" width="420"></a>
+<a href="https://open.spotify.com/track/0G6aGXhHvB9QIiWEEuxgwL"><img src="assets/now-playing.svg" alt="last played: Wus Good / Curious by PARTYNEXTDOOR" width="420"></a>
 <!--now:end-->
 
 **right now:**
