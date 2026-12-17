@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/6V6kANaDjDcFSOoLV6RRld"><img src="assets/now-playing.svg" alt="listening to: PIKACHU by The Kid LAROI" width="420"></a>
+<a href="https://open.spotify.com/track/0jF2AdhsalO1L7KkhK4LE5"><img src="assets/now-playing.svg" alt="listening to: Practice by Drake" width="420"></a>
 <!--now:end-->
 
 **right now:**
