@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/3YJJjQPAbDT7mGpX3WtQ9A"><img src="assets/now-playing.svg" alt="last played: Good Days by SZA" width="420"></a>
+<a href="https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB"><img src="assets/now-playing.svg" alt="last played: See You Again (feat. Kali Uchis) by Tyler, The Creator, Kali Uchis" width="420"></a>
 <!--now:end-->
 
 **right now:**
