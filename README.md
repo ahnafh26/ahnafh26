@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/2AXyDKTC0kFvSiQPgje4ql"><img src="assets/now-playing.svg" alt="last played: BACKSTREETS (FEAT. TEEZO TOUCHDOWN) by Don Toliver, Teezo Touchdown" width="420"></a>
+<a href="https://open.spotify.com/track/4k6Uh1HXdhtusDW5y8Gbvy"><img src="assets/now-playing.svg" alt="last played: Bad Habit by Steve Lacy" width="420"></a>
 <!--now:end-->
 
 **right now:**
