@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/2XHzzp1j4IfTNp1FTn7YFg"><img src="assets/now-playing.svg" alt="last played: Love Me by Lil Wayne, Drake" width="420"></a>
+<a href="https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON"><img src="assets/now-playing.svg" alt="last played: Best Part (feat. H.E.R.) by Daniel Caesar, H.E.R." width="420"></a>
 <!--now:end-->
 
 **right now:**
