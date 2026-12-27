@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/6dKHEOxmG7I6SraR7QFT6e"><img src="assets/now-playing.svg" alt="listening to: D.T.B. (Interlude) by A Boogie Wit da Hoodie" width="420"></a>
+<a href="https://open.spotify.com/track/2c7z5oRcPBbqRaBY2mLWcf"><img src="assets/now-playing.svg" alt="last played: NEW DROP by Don Toliver" width="420"></a>
 <!--now:end-->
 
 **right now:**
