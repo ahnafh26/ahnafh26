@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/6dKHEOxmG7I6SraR7QFT6e"><img src="assets/now-playing.svg" alt="last played: D.T.B. (Interlude) by A Boogie Wit da Hoodie" width="420"></a>
+<a href="https://open.spotify.com/track/6fujklziTHa8uoM5OQSfIo"><img src="assets/now-playing.svg" alt="last played: Black Beatles by Rae Sremmurd, Gucci Mane" width="420"></a>
 <!--now:end-->
 
 **right now:**
