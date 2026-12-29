@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/2BJWxD8xKrDv8vneTvTIm9"><img src="assets/now-playing.svg" alt="last played: Beat the Odds by Lil Tjay" width="420"></a>
+<a href="https://open.spotify.com/track/4o4wEDRqotccDTXiQ7TORu"><img src="assets/now-playing.svg" alt="last played: Un-thinkable (I&#x27;m Ready) (feat. Drake) - Remix by Alicia Keys, Drake" width="420"></a>
 <!--now:end-->
 
 **right now:**
