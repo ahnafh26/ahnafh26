@@ -5,7 +5,7 @@ uwaterloo math + laurier bba double degree. i build tools that make student life
 <!--now:start-->
 📍 1st year @ uwaterloo × laurier
 
-<a href="https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV"><img src="assets/now-playing.svg" alt="last played: Sure Thing by Miguel" width="420"></a>
+<a href="https://open.spotify.com/track/2sqsNXfN0HtgDEgaHXiUTa"><img src="assets/now-playing.svg" alt="last played: Won&#x27;t Be Late (feat. Drake) by Swae Lee, Drake" width="420"></a>
 <!--now:end-->
 
 **right now:**
